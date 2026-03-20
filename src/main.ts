@@ -5,7 +5,7 @@ async function bootstrap() {
   dotenv.config();
   const app = await NestFactory.create(AppModule);
   console.log('difference');
-  
+  console.log('hello world');
   await app.listen(3000);
 }
 bootstrap();
